@@ -2,12 +2,12 @@
 title: PHOTORAMA
 email: ""
 description: "Photo Journal"
-url: "https://sunbliss.github.io"
-baseurl: "/photorama"
-facebook_username: ""
+url: "https://caelusisbased.github.io"
+baseurl: "/rosesart"
+#facebook_username: ""
 twitter_username: ""
-instagram_username: ""
-github_username:  ""
+instagram_username: "iamrose0004"
+github_username:  "CaelusIsBased"
 deviantart_username: ""
 flickr_username: ""
 discus_shortname: ""
@@ -15,7 +15,7 @@ share: true
 
 # Owner/author information
 owner:
-  name:   photorama
+  name:   rose
   avatar: avatar.png
   favicon: favicon.ico
   info: photography website template
@@ -33,9 +33,9 @@ comments :
 
 # Internal nav
 nav:
-  - GALLERY: "https://sunbliss.github.io/photorama/gallery/"  
-  - JOURNAL: "https://sunbliss.github.io/photorama/journal/"
-  - ABOUT: "https://sunbliss.github.io/photorama/about/"
+  - GALLERY: "https://caelusisbased.github.io/rosesart/gallery/"  
+  - JOURNAL: "https://caelusisbased.github.io/rosesart/journal/"
+  - ABOUT: "https://caelusisbased.github.io/rosesart/about/"
 
 # All translation keys
 translations:
